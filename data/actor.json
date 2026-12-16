@@ -1,0 +1,32 @@
+{
+  "actor": "benthepythondev/statistics-canada-tables-scraper",
+  "actor_id": "zHNBtioi2xxRsBgyO",
+  "name": "statistics-canada-tables-scraper",
+  "title": "Statistics Canada Tables Scraper",
+  "description": "Collect Statistics Canada Web Data Service records and export status, download url, table id, language, source, scraped at as structured JSON, CSV or Excel data.",
+  "categories": [
+    "BUSINESS",
+    "AUTOMATION",
+    "OTHER"
+  ],
+  "store_url": "https://apify.com/benthepythondev/statistics-canada-tables-scraper",
+  "markdown_url": "https://apify.com/benthepythondev/statistics-canada-tables-scraper.md",
+  "mcp_url": "https://mcp.apify.com/?tools=benthepythondev/statistics-canada-tables-scraper",
+  "pricing_events": [
+    {
+      "event": "apify-actor-start",
+      "price_usd": 5e-05,
+      "title": "Actor Start"
+    },
+    {
+      "event": "apify-default-dataset-item",
+      "price_usd": 0.0025,
+      "title": "result"
+    }
+  ],
+  "stats": {
+    "total_runs": 131,
+    "total_users": 2
+  },
+  "generated_from": "https://api.apify.com/v2/acts/benthepythondev~statistics-canada-tables-scraper"
+}

@@ -1,0 +1,31 @@
+# Statistics Canada Tables Scraper Agent Skill
+
+> Portable SKILL.md skill for resolving the official Statistics Canada full-table CSV download link for an eight-digit table ID (productId) in English or French through the Statistics Canada Tables Scraper Apify Actor, with an optional safe ZIP download and CSV extraction helper.
+
+## Install
+
+- Command: `npx skills add benthepythondev00/statistics-canada-tables-scraper-skill --skill statistics-canada-tables-scraper -y`
+- Skill file: https://raw.githubusercontent.com/benthepythondev00/statistics-canada-tables-scraper-skill/main/skills/statistics-canada-tables-scraper/SKILL.md
+- Live Actor: https://apify.com/benthepythondev/statistics-canada-tables-scraper
+- MCP endpoint: https://mcp.apify.com/?tools=benthepythondev/statistics-canada-tables-scraper
+
+## What it does
+
+- Inputs: `tableId` (8-digit Statistics Canada productId, default `14100022`), `language` (`en` or `fr`, default `en`), `maxResults` (1-1000, default 3 in the Actor)
+- Returns one JSON row per run: `status`, `download_url`, `table_id`, `language`, `source`, `scraped_at`
+- The Actor returns the table ZIP download URL, not the data rows; a run returns exactly one row even when `maxResults` is higher
+- Bundled CLI: `skills/statistics-canada-tables-scraper/scripts/query_statcan_tables.py` (standard library only, dry run supported)
+- Optional ZIP download: `--download-dir DIR` validates the StatCan URL, enforces `--max-download-mb` (default 250), extracts safe `.csv` files
+- Pricing: $0.0025 per returned result plus $0.00005 Actor Start on the Apify Free plan at 512 MB (lower on paid plans); cap each run with `maxTotalChargeUsd`
+- Verified limits: non-8-digit IDs get WDS HTTP 406; a nonexistent 8-digit ID returns SUCCESS with a ZIP URL that answers HTTP 404; ZIPs contain `<tableId>.csv` and `<tableId>_MetaData.csv` with a UTF-8 BOM
+
+## Reference
+
+- Actor inputs: https://raw.githubusercontent.com/benthepythondev00/statistics-canada-tables-scraper-skill/main/skills/statistics-canada-tables-scraper/references/actor-inputs.md
+- Output fields: https://raw.githubusercontent.com/benthepythondev00/statistics-canada-tables-scraper-skill/main/skills/statistics-canada-tables-scraper/references/output-fields.md
+- WDS API notes: https://raw.githubusercontent.com/benthepythondev00/statistics-canada-tables-scraper-skill/main/skills/statistics-canada-tables-scraper/references/wds-api.md
+- Repository: https://github.com/benthepythondev00/statistics-canada-tables-scraper-skill
+
+## Attribution
+
+Built by Ben (benthepythondev on Apify): https://apify.com/benthepythondev

@@ -1,0 +1,18 @@
+[
+  {
+    "status": "SUCCESS",
+    "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/14100022-eng.zip",
+    "table_id": "14100022",
+    "language": "en",
+    "source": "Statistics Canada Web Data Service",
+    "scraped_at": "2026-12-16T19:23:34.166940+00:00"
+  },
+  {
+    "status": "SUCCESS",
+    "download_url": "https://www150.statcan.gc.ca/n1/tbl/csv/14100022-fra.zip",
+    "table_id": "14100022",
+    "language": "fr",
+    "source": "Statistics Canada Web Data Service",
+    "scraped_at": "2026-12-16T19:23:38.644909+00:00"
+  }
+]
